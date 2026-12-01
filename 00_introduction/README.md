@@ -63,4 +63,4 @@ Every notebook except 06 needs only NumPy, Pandas and Matplotlib, and runs in se
 
 ## After this module
 
-**Module 01 · Tokenization in depth**: byte-level BPE on a real corpus, pre-tokenization, and vocabulary-size experiments. See the roadmap in [`intro-to-slms.md`](../intro-to-slms.md#️-10-the-learning-roadmap).
+**[Module 01 · Tokenization](../01_tokenization/)**: Unicode and UTF-8 from the bit rules, byte-level BPE with a fast trainer, and a tested, versioned tokenizer you train yourself. See the roadmap in [`intro-to-slms.md`](../intro-to-slms.md#️-10-the-learning-roadmap).

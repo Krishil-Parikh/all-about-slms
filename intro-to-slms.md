@@ -11,7 +11,7 @@
 
 <!-- Update the numbers in this badge as lessons are completed -->
 <p align="center">
-  <img src="https://img.shields.io/badge/progress-8%20%2F%2062%20lessons-a78bfa?style=flat-square" />
+  <img src="https://img.shields.io/badge/progress-11%20%2F%2062%20lessons-a78bfa?style=flat-square" />
   <img src="https://img.shields.io/badge/current%20module-01%20·%20Tokenization-22d3ee?style=flat-square" />
   <img src="https://img.shields.io/badge/weights-randomly%20initialized-1e1748?style=flat-square" />
 </p>
@@ -792,12 +792,12 @@ flowchart TB
 
 </details>
 
-<details>
-<summary><b>✂️ 01 — Tokenization</b> &nbsp;<code>0 / 4</code></summary>
+<details open>
+<summary><b>✂️ 01 — Tokenization</b> &nbsp;<code>3 / 4</code> &nbsp;·&nbsp; <a href="01_tokenization/">notebooks</a></summary>
 
-- [ ] Tokenizer fundamentals
-- [ ] Byte Pair Encoding
-- [ ] Train your own tokenizer
+- [x] [Tokenizer fundamentals](01_tokenization/00_tokenizer_fundamentals.ipynb)
+- [x] [Byte Pair Encoding](01_tokenization/01_byte_pair_encoding.ipynb)
+- [x] [Train your own tokenizer](01_tokenization/02_train_your_own_tokenizer.ipynb)
 - [ ] Vocabulary experiments
 
 </details>
